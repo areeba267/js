@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript If Else Practice</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .box h2 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .box p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        button {
+            border: none;
+            padding: 12px 20px;
+            background: #4f46e5;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #3730a3;
+        }
+
+        .result {
+            margin-top: 15px;
+            padding: 12px;
+            background: #f1f5ff;
+            border-radius: 8px;
+            color: #222;
+            font-weight: bold;
+            min-height: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+    <h1>JavaScript If Else Practice</h1>
+
+    <p class="subtitle">
+        Basic, Intermediate, Advanced & Challenging
+    </p>
+
+
+    <!-- =========================================
+         1. POSITIVE NEGATIVE ZERO
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>1. Positive, Negative, or Zero</h2>
+
+        <p>
+            Take a number and check whether it is positive,
+            negative, or zero.
+        </p>
+
+        <button onclick="positiveNegative()">
+            Check Number
+        </button>
+
+        <div
+            class="result"
+            id="result1"
+        ></div>
+
+    </div>
+
+
+    <!-- =========================================
+         2. EVEN OR ODD
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>2. Even or Odd</h2>
+
+        <p>
+            Take a number and check whether it is even or odd.
+        </p>
+
+        <button onclick="evenOdd()">
+            Check Number
+        </button>
+
+        <div
+            class="result"
+            id="result2"
+        ></div>
+
+    </div>
+
+
+    <!-- =========================================
+         3. VOTING ELIGIBILITY
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>3. Voting Eligibility</h2>
+
+        <p>
+            Check whether the user is eligible to vote.
+        </p>
+
+        <button onclick="votingEligibility()">
+            Check Eligibility
+        </button>
+
+        <div
+            class="result"
+            id="result3"
+        ></div>
+
+    </div>
+
+
+    <!-- =========================================
+         4. GRADE CALCULATOR
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>4. Grade Calculator</h2>
+
+        <p>
+            Enter marks and calculate the grade.
+        </p>
+
+        <button onclick="gradeCalculator()">
+            Calculate Grade
+        </button>
+
+        <div
+            class="result"
+            id="result4"
+        ></div>
+
+    </div>
+
+
+    <!-- =========================================
+         5. LARGEST OF TWO NUMBERS
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>5. Largest of Two Numbers</h2>
+
+        <p>
+            Enter two numbers and find the larger number.
+        </p>
+
+        <button onclick="largestNumber()">
+            Find Largest
+        </button>
+
+        <div
+            class="result"
+            id="result5"
+        ></div>
+
+    </div>
+
+
+    <!-- =========================================
+         6. TEMPERATURE CHECKER
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>6. Temperature Checker</h2>
+
+        <p>
+            Check temperature category.
+        </p>
+
+        <button onclick="temperatureChecker()">
+            Check Temperature
+        </button>
+
+        <div
+            class="result"
+            id="result6"
+        ></div>
+
+    </div>
+
+
+    <!-- =========================================
+         7. LOGIN SYSTEM
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>7. Login System</h2>
+
+        <p>
+            Check username and password using nested if.
+        </p>
+
+        <button onclick="loginSystem()">
+            Login
+        </button>
+
+        <div
+            class="result"
+            id="result7"
+        ></div>
+
+    </div>
+
+
+    <!-- =========================================
+         8. STUDENT ADMISSION
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>8. Student Admission Checker</h2>
+
+        <p>
+            Check age, marks and interview result.
+        </p>
+
+        <button onclick="admissionChecker()">
+            Check Admission
+        </button>
+
+        <div
+            class="result"
+            id="result8"
+        ></div>
+
+    </div>
+
+
+    <!-- =========================================
+         9. ATM WITHDRAWAL
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>9. ATM Withdrawal System</h2>
+
+        <p>
+            Check PIN, withdrawal amount and balance.
+        </p>
+
+        <button onclick="atmSystem()">
+            Withdraw Money
+        </button>
+
+        <div
+            class="result"
+            id="result9"
+        ></div>
+
+    </div>
+
+
+    <!-- =========================================
+         10. ONLINE SHOPPING
+    ========================================== -->
+
+    <div class="box">
+
+        <h2>10. Online Shopping Discount</h2>
+
+        <p>
+            Calculate discount based on amount and membership.
+        </p>
+
+        <button onclick="shoppingDiscount()">
+            Calculate Discount
+        </button>
+
+        <div
+            class="result"
+            id="result10"
+        ></div>
+
+    </div>
+
+
+</div>
+
+
+
+<script>
+
+
+/* =====================================================
+   1. POSITIVE, NEGATIVE OR ZERO
+===================================================== */
+
+function positiveNegative() {
+
+    let number = Number(
+        prompt("Enter a number:")
+    );
+
+
+    if (number > 0) {
+
+        document.getElementById("result1").innerText =
+            "The number is Positive";
+
+    }
+
+    else if (number < 0) {
+
+        document.getElementById("result1").innerText =
+            "The number is Negative";
+
+    }
+
+    else {
+
+        document.getElementById("result1").innerText =
+            "The number is Zero";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   2. EVEN OR ODD
+===================================================== */
+
+function evenOdd() {
+
+    let number = Number(
+        prompt("Enter a number:")
+    );
+
+
+    if (number % 2 === 0) {
+
+        document.getElementById("result2").innerText =
+            "The number is Even";
+
+    }
+
+    else {
+
+        document.getElementById("result2").innerText =
+            "The number is Odd";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   3. VOTING ELIGIBILITY
+===================================================== */
+
+function votingEligibility() {
+
+    let age = Number(
+        prompt("Enter your age:")
+    );
+
+
+    if (age >= 18) {
+
+        document.getElementById("result3").innerText =
+            "You can vote";
+
+    }
+
+    else {
+
+        document.getElementById("result3").innerText =
+            "You cannot vote";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   4. GRADE CALCULATOR
+===================================================== */
+
+function gradeCalculator() {
+
+    let marks = Number(
+        prompt("Enter your marks:")
+    );
+
+
+    if (marks >= 90 && marks <= 100) {
+
+        document.getElementById("result4").innerText =
+            "Grade: A+";
+
+    }
+
+    else if (marks >= 80 && marks <= 89) {
+
+        document.getElementById("result4").innerText =
+            "Grade: A";
+
+    }
+
+    else if (marks >= 70 && marks <= 79) {
+
+        document.getElementById("result4").innerText =
+            "Grade: B";
+
+    }
+
+    else if (marks >= 60 && marks <= 69) {
+
+        document.getElementById("result4").innerText =
+            "Grade: C";
+
+    }
+
+    else if (marks >= 0 && marks < 60) {
+
+        document.getElementById("result4").innerText =
+            "Fail";
+
+    }
+
+    else {
+
+        document.getElementById("result4").innerText =
+            "Invalid Marks";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   5. LARGEST OF TWO NUMBERS
+===================================================== */
+
+function largestNumber() {
+
+    let number1 = Number(
+        prompt("Enter first number:")
+    );
+
+    let number2 = Number(
+        prompt("Enter second number:")
+    );
+
+
+    if (number1 > number2) {
+
+        document.getElementById("result5").innerText =
+            number1 + " is larger";
+
+    }
+
+    else if (number2 > number1) {
+
+        document.getElementById("result5").innerText =
+            number2 + " is larger";
+
+    }
+
+    else {
+
+        document.getElementById("result5").innerText =
+            "Both numbers are equal";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   6. TEMPERATURE CHECKER
+===================================================== */
+
+function temperatureChecker() {
+
+    let temperature = Number(
+        prompt("Enter temperature:")
+    );
+
+
+    if (temperature > 40) {
+
+        document.getElementById("result6").innerText =
+            "Very Hot";
+
+    }
+
+    else if (temperature >= 30) {
+
+        document.getElementById("result6").innerText =
+            "Hot";
+
+    }
+
+    else if (temperature >= 20) {
+
+        document.getElementById("result6").innerText =
+            "Normal";
+
+    }
+
+    else {
+
+        document.getElementById("result6").innerText =
+            "Cold";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   7. LOGIN SYSTEM
+===================================================== */
+
+function loginSystem() {
+
+    let username = prompt(
+        "Enter username:"
+    );
+
+    let password = prompt(
+        "Enter password:"
+    );
+
+
+    /*
+        NESTED IF
+    */
+
+    if (username === "admin") {
+
+        if (password === "12345") {
+
+            document.getElementById("result7").innerText =
+                "Login Successful";
+
+        }
+
+        else {
+
+            document.getElementById("result7").innerText =
+                "Wrong Password";
+
+        }
+
+    }
+
+    else {
+
+        document.getElementById("result7").innerText =
+            "Wrong Username";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   8. STUDENT ADMISSION CHECKER
+===================================================== */
+
+function admissionChecker() {
+
+    let age = Number(
+        prompt("Enter your age:")
+    );
+
+    let marks = Number(
+        prompt("Enter your marks:")
+    );
+
+    let interview = prompt(
+        "Enter interview result (pass/fail):"
+    );
+
+
+    /*
+        FIRST CONDITION
+    */
+
+    if (age >= 18 && marks >= 60) {
+
+
+        /*
+            NESTED IF
+        */
+
+        if (
+            interview.toLowerCase() === "pass"
+        ) {
+
+            document.getElementById("result8").innerText =
+                "Admission Approved";
+
+        }
+
+        else {
+
+            document.getElementById("result8").innerText =
+                "Admission Rejected: Interview Failed";
+
+        }
+
+    }
+
+    else {
+
+        document.getElementById("result8").innerText =
+            "Admission Rejected: Age or Marks requirement not met";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   9. ATM WITHDRAWAL SYSTEM
+===================================================== */
+
+function atmSystem() {
+
+    let balance = Number(
+        prompt("Enter account balance:")
+    );
+
+    let withdrawal = Number(
+        prompt("Enter withdrawal amount:")
+    );
+
+    let pin = prompt(
+        "Enter PIN:"
+    );
+
+
+    let correctPin = "1234";
+
+
+    /*
+        CHECK PIN
+    */
+
+    if (pin === correctPin) {
+
+
+        /*
+            CHECK WITHDRAWAL
+        */
+
+        if (withdrawal > 0) {
+
+
+            /*
+                CHECK BALANCE
+            */
+
+            if (withdrawal <= balance) {
+
+                balance =
+                    balance - withdrawal;
+
+
+                document.getElementById("result9").innerText =
+                    "Withdrawal Successful. Remaining Balance: Rs. " +
+                    balance;
+
+            }
+
+            else {
+
+                document.getElementById("result9").innerText =
+                    "Insufficient Balance";
+
+            }
+
+        }
+
+        else {
+
+            document.getElementById("result9").innerText =
+                "Withdrawal amount must be greater than 0";
+
+        }
+
+    }
+
+    else {
+
+        document.getElementById("result9").innerText =
+            "Incorrect PIN";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   10. ONLINE SHOPPING DISCOUNT
+===================================================== */
+
+function shoppingDiscount() {
+
+    let amount = Number(
+        prompt("Enter total shopping amount:")
+    );
+
+
+    let membership = prompt(
+        "Are you a member? (yes/no)"
+    );
+
+
+    let discount = 0;
+
+
+    /*
+        MAIN DISCOUNT
+    */
+
+    if (amount >= 10000) {
+
+        discount = 20;
+
+    }
+
+    else if (amount >= 5000) {
+
+        discount = 10;
+
+    }
+
+    else if (amount >= 2000) {
+
+        discount = 5;
+
+    }
+
+    else {
+
+        discount = 0;
+
+    }
+
+
+    /*
+        NESTED IF
+        MEMBER DISCOUNT
+    */
+
+    if (
+        membership.toLowerCase() === "yes"
+    ) {
+
+        if (discount > 0) {
+
+            discount =
+                discount + 5;
+
+        }
+
+        else {
+
+            discount = 5;
+
+        }
+
+    }
+
+
+    /*
+        FINAL CALCULATION
+    */
+
+    let discountAmount =
+        amount * discount / 100;
+
+
+    let finalAmount =
+        amount - discountAmount;
+
+
+    document.getElementById("result10").innerHTML =
+
+        "Original Amount: Rs. " +
+        amount +
+        "<br>" +
+
+        "Total Discount: " +
+        discount +
+        "%<br>" +
+
+        "Discount Amount: Rs. " +
+        discountAmount +
+        "<br>" +
+
+        "Final Amount: Rs. " +
+        finalAmount;
+
+}
+
+</script>
+
+
+</body>
+</html>
